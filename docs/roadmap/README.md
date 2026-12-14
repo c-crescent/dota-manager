@@ -25,7 +25,7 @@ Each version ends playable and keeps saves from the version before it. Every ver
 
 | Version | Focus |
 | --- | --- |
-| [0.1](v0.1-vertical-slice.md) | Vertical slice |
+| [0.1](v0.1-vertical-slice.md) | Vertical slice (built) |
 | [0.2](v0.2-player-depth.md) | Player depth |
 | [0.3](v0.3-draft-and-meta.md) | Draft and meta |
 | [0.4](v0.4-full-season.md) | Full season |
