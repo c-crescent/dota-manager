@@ -37,7 +37,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 73,
@@ -77,7 +80,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 68,
@@ -114,7 +120,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 1,
@@ -151,7 +160,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 113,
@@ -188,7 +200,10 @@
         "turn_rate": 0.7,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 2,
@@ -226,7 +241,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 3,
@@ -264,7 +282,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 1200
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 65,
@@ -301,7 +322,13 @@
         "turn_rate": 0.9,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        3,
+        2
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 38,
@@ -339,7 +366,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 150,
@@ -378,7 +408,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 4,
@@ -416,7 +449,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 62,
@@ -452,7 +488,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 1000
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 78,
@@ -491,7 +530,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 99,
@@ -529,7 +571,10 @@
         "turn_rate": 0.9,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 61,
@@ -567,7 +612,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 96,
@@ -606,7 +654,13 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        3,
+        4
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 81,
@@ -645,7 +699,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 66,
@@ -681,7 +738,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 56,
@@ -718,7 +778,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 51,
@@ -756,7 +819,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 5,
@@ -793,7 +859,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 55,
@@ -830,7 +899,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 119,
@@ -868,7 +940,13 @@
         "turn_rate": 0.7,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        4,
+        5
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 135,
@@ -904,7 +982,13 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        3,
+        5
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 50,
@@ -941,7 +1025,10 @@
         "turn_rate": 0.7,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 43,
@@ -979,7 +1066,10 @@
         "turn_rate": 0.8,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 87,
@@ -1017,7 +1107,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 69,
@@ -1056,7 +1149,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 49,
@@ -1096,7 +1192,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 6,
@@ -1133,7 +1232,10 @@
         "turn_rate": 0.7,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 107,
@@ -1172,7 +1274,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 7,
@@ -1210,7 +1315,10 @@
         "turn_rate": 0.9,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 103,
@@ -1248,7 +1356,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 106,
@@ -1287,7 +1398,10 @@
         "turn_rate": 0.8,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 58,
@@ -1325,7 +1439,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 33,
@@ -1362,7 +1479,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 41,
@@ -1401,7 +1521,13 @@
         "turn_rate": 0.9,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        1,
+        3
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 121,
@@ -1439,7 +1565,13 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        5,
+        4
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 72,
@@ -1476,7 +1608,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 1000
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 123,
@@ -1514,7 +1649,13 @@
         "turn_rate": 0.9,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        4,
+        5
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 59,
@@ -1551,7 +1692,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 74,
@@ -1590,7 +1734,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 91,
@@ -1627,7 +1774,10 @@
         "turn_rate": 0.7,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 64,
@@ -1665,7 +1815,10 @@
         "turn_rate": 0.8,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 8,
@@ -1702,7 +1855,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 90,
@@ -1739,7 +1895,10 @@
         "turn_rate": 0.7,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 145,
@@ -1776,7 +1935,10 @@
         "turn_rate": 1,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 23,
@@ -1816,7 +1978,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 155,
@@ -1853,7 +2018,10 @@
         "turn_rate": 0.7,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 104,
@@ -1892,7 +2060,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 52,
@@ -1931,7 +2102,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 31,
@@ -1967,7 +2141,10 @@
         "turn_rate": 0.7,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 54,
@@ -2005,7 +2182,10 @@
         "turn_rate": 0.9,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 25,
@@ -2043,7 +2223,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 26,
@@ -2081,7 +2264,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 80,
@@ -2118,7 +2304,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 48,
@@ -2155,7 +2344,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 77,
@@ -2193,7 +2385,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 97,
@@ -2231,7 +2426,10 @@
         "turn_rate": 0.8,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 136,
@@ -2270,7 +2468,13 @@
         "turn_rate": 0.9,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        4,
+        2
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 129,
@@ -2308,7 +2512,13 @@
         "turn_rate": 0.8,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        3,
+        2
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 94,
@@ -2345,7 +2555,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 82,
@@ -2385,7 +2598,10 @@
         "turn_rate": 0.9,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 9,
@@ -2424,7 +2640,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 114,
@@ -2462,7 +2681,13 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        1,
+        2
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 10,
@@ -2501,7 +2726,13 @@
         "turn_rate": 0.7,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        1,
+        2
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 138,
@@ -2538,7 +2769,13 @@
         "turn_rate": 0.7,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        1,
+        2
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 89,
@@ -2578,7 +2815,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 53,
@@ -2616,7 +2856,10 @@
         "turn_rate": 0.9,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 36,
@@ -2654,7 +2897,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 60,
@@ -2693,7 +2939,10 @@
         "turn_rate": 0.6,
         "day_vision": 800,
         "night_vision": 1800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 88,
@@ -2731,7 +2980,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 84,
@@ -2770,7 +3022,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 57,
@@ -2807,7 +3062,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 111,
@@ -2845,7 +3103,10 @@
         "turn_rate": 0.7,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 76,
@@ -2882,7 +3143,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 120,
@@ -2922,7 +3186,13 @@
         "turn_rate": 0.9,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        3,
+        2
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 44,
@@ -2958,7 +3228,10 @@
         "turn_rate": 0.8,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 12,
@@ -2996,7 +3269,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 110,
@@ -3035,7 +3311,10 @@
         "turn_rate": 0.9,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 137,
@@ -3072,7 +3351,13 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        3,
+        2
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 13,
@@ -3110,7 +3395,13 @@
         "turn_rate": 0.9,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        2,
+        3
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 14,
@@ -3148,7 +3439,10 @@
         "turn_rate": 0.7,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 45,
@@ -3184,7 +3478,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 39,
@@ -3221,7 +3518,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 15,
@@ -3259,7 +3559,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 32,
@@ -3296,7 +3599,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 131,
@@ -3334,7 +3640,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 86,
@@ -3371,7 +3680,13 @@
         "turn_rate": 0.7,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        4,
+        5
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 16,
@@ -3410,7 +3725,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 79,
@@ -3448,7 +3766,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 11,
@@ -3484,7 +3805,10 @@
         "turn_rate": 0.9,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 27,
@@ -3523,7 +3847,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 75,
@@ -3562,7 +3889,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 101,
@@ -3599,7 +3929,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 28,
@@ -3638,7 +3971,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 93,
@@ -3676,7 +4012,10 @@
         "turn_rate": 0.7,
         "day_vision": 1800,
         "night_vision": 1800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 128,
@@ -3714,7 +4053,13 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        4,
+        5
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 35,
@@ -3750,7 +4095,10 @@
         "turn_rate": 0.7,
         "day_vision": 1800,
         "night_vision": 1400
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 67,
@@ -3787,7 +4135,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 71,
@@ -3826,7 +4177,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 17,
@@ -3865,7 +4219,10 @@
         "turn_rate": 0.8,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 18,
@@ -3904,7 +4261,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 105,
@@ -3940,7 +4300,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 46,
@@ -3976,7 +4339,10 @@
         "turn_rate": 0.7,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 109,
@@ -4013,7 +4379,13 @@
         "turn_rate": 0.8,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        1,
+        2
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 29,
@@ -4052,7 +4424,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 98,
@@ -4089,7 +4464,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 34,
@@ -4126,7 +4504,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 19,
@@ -4166,7 +4547,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 83,
@@ -4205,7 +4589,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 95,
@@ -4243,7 +4630,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 100,
@@ -4280,7 +4670,13 @@
         "turn_rate": 0.7,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        4,
+        5
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 108,
@@ -4319,7 +4715,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 85,
@@ -4357,7 +4756,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 70,
@@ -4394,7 +4796,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 20,
@@ -4433,7 +4838,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 40,
@@ -4472,7 +4880,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 47,
@@ -4510,7 +4921,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 92,
@@ -4549,7 +4963,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 126,
@@ -4587,7 +5004,13 @@
         "turn_rate": 0.7,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [
+        2,
+        4
+      ],
+      "meta_tier": "B",
+      "counters": []
     },
     {
       "id": 37,
@@ -4624,7 +5047,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 63,
@@ -4660,7 +5086,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 21,
@@ -4699,7 +5128,10 @@
         "turn_rate": 0.8,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 112,
@@ -4736,7 +5168,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 1200
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 30,
@@ -4773,7 +5208,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 42,
@@ -4812,7 +5250,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     },
     {
       "id": 22,
@@ -4848,7 +5289,10 @@
         "turn_rate": 0.6,
         "day_vision": 1800,
         "night_vision": 800
-      }
+      },
+      "positions": [],
+      "meta_tier": null,
+      "counters": []
     }
   ]
 }

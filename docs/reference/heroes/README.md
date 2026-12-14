@@ -4,12 +4,16 @@ Real Dota 2 hero data, compiled for building and tuning the game's hero system. 
 
 | File | Holds |
 | --- | --- |
-| `heroes.json` | All 128 heroes: id, name, internal name, primary attribute, attack type, roles and base stats |
+| `heroes.json` | All 128 heroes: id, name, internal name, primary attribute, attack type, roles, positions, meta tier, counters and base stats |
 | `heroes.csv` | The same data, one row per hero, with roles joined by `\|` |
 
 - **Heroes:** 128 in all: 36 Strength, 34 Agility, 35 Intelligence and 23 Universal. These match the [Liquipedia hero grid](https://liquipedia.net/dota2/Portal:Heroes) for patch 7.42a, and the names follow its spelling.
 - **Roles:** Valve's official role tags: Carry, Support, Nuker, Disabler, Initiator, Escape, Durable and Pusher.
-- **Not included:** lane positions (1-5), power curves, meta tiers and counters. The game's own design sets these.
+- **Game fields:** `positions`, `meta_tier` and `counters` are set by the game's design, not the source data. 20 heroes have them so far, 5 per primary attribute: Mars, Primal Beast, Centaur Warrunner, Tusk, Dawnbreaker, Faceless Void, Morphling, Terrorblade, Monkey King, Hoodwink, Puck, Muerta, Grimstroke, Dark Willow, Rubick, Pangolier, Marci, Snapfire, Batrider and Void Spirit.
+  - `positions`: the main position, then one flex position. In the CSV they're joined by `|`, for example `3|2`.
+  - `meta_tier`: B for every hero to start. Patches will move tiers in 0.3.
+  - `counters`: empty for now; to be filled in later.
+- **No power curves:** heroes don't get a single Early, Mid or Late tag, because many are strong at more than one stage of a game.
 
 ## Source
 
