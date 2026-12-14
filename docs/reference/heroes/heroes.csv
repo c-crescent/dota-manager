@@ -14,7 +14,7 @@ id,name,primary_attribute,attack_type,roles,positions,laning,mid,late,meta_tier,
 78,Brewmaster,Universal,Melee,Carry|Initiator|Durable|Disabler|Nuker,,,,,,,200,0.5,75,0,1,25,26,33,24,19,17,3.2,2,1.9,150,900,1.7,100,0.35,310,0.6,1800,800
 99,Bristleback,Strength,Melee,Carry|Durable|Initiator|Nuker,,,,,,,200,1,75,0.4,1,25,34,40,22,17,15,2.8,1.8,2.8,150,900,1.8,100,0.3,295,0.9,1800,800
 61,Broodmother,Agility,Melee,Carry|Pusher|Escape|Nuker,,,,,,,200,0.25,75,0,-1,25,27,33,18,20,18,2.9,3.4,2,175,900,1.7,125,0.4,285,0.6,1800,800
-96,Centaur Warrunner,Strength,Melee,Durable|Initiator|Disabler|Nuker|Escape,3|4,2,4,4,B,,200,3,75,0,-2,25,34,36,28,15,15,4.3,1,1.6,150,900,1.7,90,0.3,295,0.6,1800,800
+96,Centaur Warrunner,Strength,Melee,Durable|Initiator|Disabler|Nuker|Escape,2|3,2,4,4,B,,200,3,75,0,-2,25,34,36,28,15,15,4.3,1,1.6,150,900,1.7,90,0.3,295,0.6,1800,800
 81,Chaos Knight,Strength,Melee,Carry|Disabler|Durable|Pusher|Initiator,,,,,,,200,0.25,75,0,2,25,37,47,24,18,18,3.1,1.8,1.2,150,900,1.7,100,0.5,325,0.6,1800,800
 66,Chen,Intelligence,Ranged,Support|Pusher,,,,,,,200,0.25,75,0.5,-1,25,29,39,23,15,19,2.2,2.1,3.2,650,1100,1.7,100,0.5,305,0.6,1800,800
 56,Clinkz,Agility,Ranged,Carry|Escape|Pusher,,,,,,,200,0.25,75,0,0,25,19,25,18,25,21,2,2.7,2.2,600,900,1.7,100,0.4,285,0.6,1800,800
@@ -22,7 +22,7 @@ id,name,primary_attribute,attack_type,roles,positions,laning,mid,late,meta_tier,
 5,Crystal Maiden,Intelligence,Ranged,Support|Disabler|Nuker,,,,,,,200,0.25,75,0,0,25,28,34,17,16,20,2.2,1.8,3.3,600,900,1.7,100,0.45,280,0.6,1800,800
 55,Dark Seer,Intelligence,Melee,Initiator|Escape|Disabler,,,,,,,200,1.5,75,0,2,25,31,37,20,19,23,2.6,1.5,2.7,150,900,1.7,100,0.59,295,0.6,1800,800
 119,Dark Willow,Intelligence,Ranged,Support|Nuker|Disabler|Escape,4|5,4,4,3,B,,200,0.25,75,0,0,25,27,35,19,18,22,2,1.6,3.5,475,1200,1.5,115,0.3,290,0.7,1800,800
-135,Dawnbreaker,Strength,Melee,Carry|Durable,3|5,3,5,4,B,,200,0.5,75,0,2,25,30,34,25,14,20,3.4,1.7,2,150,900,1.7,100,0.46,300,0.6,1800,800
+135,Dawnbreaker,Strength,Melee,Carry|Durable,1|3,3,5,4,B,,200,0.5,75,0,2,25,30,34,25,14,20,3.4,1.7,2,150,900,1.7,100,0.46,300,0.6,1800,800
 50,Dazzle,Universal,Ranged,Support|Nuker|Disabler,,,,,,,200,0.25,75,0.3,0,25,19,25,19,20,23,2.3,1.7,3.5,575,1200,1.7,100,0.3,305,0.7,1800,800
 43,Death Prophet,Universal,Ranged,Carry|Pusher|Nuker|Disabler,,,,,,,200,0.25,75,0.5,1,25,18,28,21,17,24,2.9,2.3,3,500,1000,1.7,100,0.5,295,0.8,1800,800
 87,Disruptor,Intelligence,Ranged,Support|Disabler|Nuker|Initiator,,,,,,,200,0.25,75,0,0,25,26,36,21,15,21,2.4,1.4,2.9,625,1200,1.7,100,0.4,300,0.6,1800,800
