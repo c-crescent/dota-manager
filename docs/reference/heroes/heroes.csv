@@ -6,7 +6,7 @@ id,name,primary_attribute,attack_type,roles,positions,laning,mid,late,meta_tier,
 113,Arc Warden,Universal,Ranged,Carry|Escape|Nuker,,,,,,,200,0.25,75,0,0,25,23,29,20,22,24,2.2,2.7,2.6,625,900,1.7,110,0.3,300,0.7,1800,800
 2,Axe,Strength,Melee,Initiator|Durable|Disabler|Carry,,,,,,,200,2,75,0,0,25,31,35,25,18,18,2.7,1.5,1.6,150,900,1.7,100,0.4,315,0.6,1800,800
 3,Bane,Universal,Ranged,Support|Disabler|Nuker|Durable,,,,,,,200,0.25,75,0,0,25,24,30,23,23,23,2.5,2.5,2.5,425,900,1.7,100,0.3,305,0.6,1800,1200
-65,Batrider,Universal,Ranged,Initiator|Disabler|Escape,3|2,,,,B,,200,1.25,75,0,1,25,12,16,23,13,23,2.9,2,3.2,400,900,1.7,100,0.3,310,0.9,1800,800
+65,Batrider,Universal,Ranged,Initiator|Disabler|Escape,3|2,5,4,2,B,,200,1.25,75,0,1,25,12,16,23,13,23,2.9,2,3.2,400,900,1.7,100,0.3,310,0.9,1800,800
 38,Beastmaster,Universal,Melee,Initiator|Disabler|Durable|Nuker,,,,,,,200,0.25,75,0,-1,25,23,27,24,19,16,2.9,2.3,1.9,150,0,1.7,90,0.3,305,0.6,1800,800
 150,Bex & Bogg,Intelligence,Ranged,Support|Disabler|Initiator|Pusher|Durable,,,,,,,200,1,75,0,-1,25,21,25,20,18,26,2.4,2.2,3.6,600,900,1.7,100,0.45,295,0.6,1800,800
 4,Bloodseeker,Agility,Melee,Carry|Disabler|Nuker|Initiator,,,,,,,200,0.25,75,0,2,25,35,41,24,24,17,2.7,3.1,2,150,900,1.7,100,0.43,290,0.6,1800,800
@@ -14,15 +14,15 @@ id,name,primary_attribute,attack_type,roles,positions,laning,mid,late,meta_tier,
 78,Brewmaster,Universal,Melee,Carry|Initiator|Durable|Disabler|Nuker,,,,,,,200,0.5,75,0,1,25,26,33,24,19,17,3.2,2,1.9,150,900,1.7,100,0.35,310,0.6,1800,800
 99,Bristleback,Strength,Melee,Carry|Durable|Initiator|Nuker,,,,,,,200,1,75,0.4,1,25,34,40,22,17,15,2.8,1.8,2.8,150,900,1.8,100,0.3,295,0.9,1800,800
 61,Broodmother,Agility,Melee,Carry|Pusher|Escape|Nuker,,,,,,,200,0.25,75,0,-1,25,27,33,18,20,18,2.9,3.4,2,175,900,1.7,125,0.4,285,0.6,1800,800
-96,Centaur Warrunner,Strength,Melee,Durable|Initiator|Disabler|Nuker|Escape,3|4,,,,B,,200,3,75,0,-2,25,34,36,28,15,15,4.3,1,1.6,150,900,1.7,90,0.3,295,0.6,1800,800
+96,Centaur Warrunner,Strength,Melee,Durable|Initiator|Disabler|Nuker|Escape,3|4,2,4,4,B,,200,3,75,0,-2,25,34,36,28,15,15,4.3,1,1.6,150,900,1.7,90,0.3,295,0.6,1800,800
 81,Chaos Knight,Strength,Melee,Carry|Disabler|Durable|Pusher|Initiator,,,,,,,200,0.25,75,0,2,25,37,47,24,18,18,3.1,1.8,1.2,150,900,1.7,100,0.5,325,0.6,1800,800
 66,Chen,Intelligence,Ranged,Support|Pusher,,,,,,,200,0.25,75,0.5,-1,25,29,39,23,15,19,2.2,2.1,3.2,650,1100,1.7,100,0.5,305,0.6,1800,800
 56,Clinkz,Agility,Ranged,Carry|Escape|Pusher,,,,,,,200,0.25,75,0,0,25,19,25,18,25,21,2,2.7,2.2,600,900,1.7,100,0.4,285,0.6,1800,800
 51,Clockwerk,Strength,Melee,Initiator|Disabler|Durable|Nuker,,,,,,,200,0.5,75,0,1,25,24,26,26,13,18,3.2,2.3,1.7,150,900,1.7,100,0.33,310,0.6,1800,800
 5,Crystal Maiden,Intelligence,Ranged,Support|Disabler|Nuker,,,,,,,200,0.25,75,0,0,25,28,34,17,16,20,2.2,1.8,3.3,600,900,1.7,100,0.45,280,0.6,1800,800
 55,Dark Seer,Intelligence,Melee,Initiator|Escape|Disabler,,,,,,,200,1.5,75,0,2,25,31,37,20,19,23,2.6,1.5,2.7,150,900,1.7,100,0.59,295,0.6,1800,800
-119,Dark Willow,Intelligence,Ranged,Support|Nuker|Disabler|Escape,4|5,,,,B,,200,0.25,75,0,0,25,27,35,19,18,22,2,1.6,3.5,475,1200,1.5,115,0.3,290,0.7,1800,800
-135,Dawnbreaker,Strength,Melee,Carry|Durable,3|5,,,,B,,200,0.5,75,0,2,25,30,34,25,14,20,3.4,1.7,2,150,900,1.7,100,0.46,300,0.6,1800,800
+119,Dark Willow,Intelligence,Ranged,Support|Nuker|Disabler|Escape,4|5,4,4,3,B,,200,0.25,75,0,0,25,27,35,19,18,22,2,1.6,3.5,475,1200,1.5,115,0.3,290,0.7,1800,800
+135,Dawnbreaker,Strength,Melee,Carry|Durable,3|5,3,5,4,B,,200,0.5,75,0,2,25,30,34,25,14,20,3.4,1.7,2,150,900,1.7,100,0.46,300,0.6,1800,800
 50,Dazzle,Universal,Ranged,Support|Nuker|Disabler,,,,,,,200,0.25,75,0.3,0,25,19,25,19,20,23,2.3,1.7,3.5,575,1200,1.7,100,0.3,305,0.7,1800,800
 43,Death Prophet,Universal,Ranged,Carry|Pusher|Nuker|Disabler,,,,,,,200,0.25,75,0.5,1,25,18,28,21,17,24,2.9,2.3,3,500,1000,1.7,100,0.5,295,0.8,1800,800
 87,Disruptor,Intelligence,Ranged,Support|Disabler|Nuker|Initiator,,,,,,,200,0.25,75,0,0,25,26,36,21,15,21,2.4,1.4,2.9,625,1200,1.7,100,0.4,300,0.6,1800,800
@@ -35,10 +35,10 @@ id,name,primary_attribute,attack_type,roles,positions,laning,mid,late,meta_tier,
 106,Ember Spirit,Agility,Melee,Carry|Escape|Nuker|Disabler|Initiator,,,,,,,200,0.5,75,0,0,25,30,34,21,21,20,2.5,3.2,2.2,150,900,1.7,100,0.4,295,0.8,1800,800
 58,Enchantress,Intelligence,Ranged,Support|Pusher|Durable|Disabler,,,,,,,200,0.25,75,0.5,1,25,21,31,17,19,22,2,2.1,4,575,900,1.7,100,0.3,320,0.6,1800,800
 33,Enigma,Universal,Ranged,Disabler|Initiator|Pusher,,,,,,,200,0.25,75,0.5,1,25,19,25,21,14,20,2.5,1,3.5,500,900,1.7,100,0.4,280,0.6,1800,800
-41,Faceless Void,Agility,Melee,Carry|Initiator|Disabler|Escape|Durable,1|3,,,,B,,200,1,75,0,0,25,34,40,20,24,15,2.6,3.3,1.5,150,900,1.7,100,0.5,300,0.9,1800,800
-121,Grimstroke,Intelligence,Ranged,Support|Nuker|Disabler|Escape,5|4,,,,B,,200,0.25,75,0,0,25,24,28,21,18,25,2.4,1.9,3.8,600,900,1.7,100,0.35,290,0.6,1800,800
+41,Faceless Void,Agility,Melee,Carry|Initiator|Disabler|Escape|Durable,1|3,2,4,5,B,,200,1,75,0,0,25,34,40,20,24,15,2.6,3.3,1.5,150,900,1.7,100,0.5,300,0.9,1800,800
+121,Grimstroke,Intelligence,Ranged,Support|Nuker|Disabler|Escape,5|4,5,4,3,B,,200,0.25,75,0,0,25,24,28,21,18,25,2.4,1.9,3.8,600,900,1.7,100,0.35,290,0.6,1800,800
 72,Gyrocopter,Agility,Ranged,Carry|Nuker|Disabler,,,,,,,200,0.25,75,0,1,25,18,24,22,25,21,2.5,3.4,2.4,365,3000,1.7,115,0.2,315,0.6,1800,1000
-123,Hoodwink,Agility,Ranged,Support|Nuker|Escape|Disabler,4|5,,,,B,,200,0.25,75,0,0,25,25,32,16,22,21,2,3.6,2.9,575,1800,2,100,0.4,315,0.9,1800,800
+123,Hoodwink,Agility,Ranged,Support|Nuker|Escape|Disabler,4|5,4,4,3,B,,200,0.25,75,0,0,25,25,32,16,22,21,2,3.6,2.9,575,1800,2,100,0.4,315,0.9,1800,800
 59,Huskar,Strength,Ranged,Carry|Durable|Initiator,,,,,,,200,0,0,0,0,25,21,26,22,10,18,3.4,1.8,0,400,1400,1.6,100,0.3,290,0.6,1800,800
 74,Invoker,Intelligence,Ranged,Carry|Nuker|Disabler|Escape|Pusher,,,,,,,200,0.25,75,0,-1,25,19,25,19,14,22,2.5,2,4,600,900,1.7,100,0.4,280,0.6,1800,800
 91,Io,Universal,Ranged,Support|Escape|Nuker,,,,,,,200,0.25,75,0,1,25,21,27,19,14,21,3,1.6,1.7,500,1200,1.7,100,0.3,320,0.7,1800,800
@@ -58,14 +58,14 @@ id,name,primary_attribute,attack_type,roles,positions,laning,mid,late,meta_tier,
 48,Luna,Agility,Ranged,Carry|Nuker|Pusher,,,,,,,200,0.5,75,0,2,25,26,32,21,24,23,2.2,3.2,1.9,330,900,1.7,100,0.35,325,0.6,1800,800
 77,Lycan,Strength,Melee,Carry|Pusher|Durable|Escape,,,,,,,200,0.25,75,0,0,25,24,29,28,18,23,3.4,1.7,1.7,150,900,1.7,110,0.55,305,0.6,1800,800
 97,Magnus,Universal,Melee,Initiator|Disabler|Nuker|Escape,,,,,,,200,0.5,75,0.5,1,25,31,39,24,14,20,3.1,2.2,2.1,200,900,1.8,100,0.5,305,0.8,1800,800
-136,Marci,Universal,Melee,Support|Carry|Initiator|Disabler|Escape,4|2,,,,B,,200,0.25,75,0,0,25,29,33,23,22,19,3.2,2.2,1.9,150,0,1.7,100,0.3,315,0.9,1800,800
-129,Mars,Strength,Melee,Carry|Initiator|Disabler|Durable,3|2,,,,B,,200,0.25,75,0.5,0,25,26,34,23,18,21,3.7,1.7,2.4,250,900,1.8,100,0.4,310,0.8,1800,800
+136,Marci,Universal,Melee,Support|Carry|Initiator|Disabler|Escape,4|2,4,2,4,B,,200,0.25,75,0,0,25,29,33,23,22,19,3.2,2.2,1.9,150,0,1.7,100,0.3,315,0.9,1800,800
+129,Mars,Strength,Melee,Carry|Initiator|Disabler|Durable,3|2,3,5,3,B,,200,0.25,75,0.5,0,25,26,34,23,18,21,3.7,1.7,2.4,250,900,1.8,100,0.4,310,0.8,1800,800
 94,Medusa,Agility,Ranged,Carry|Disabler|Durable,,,,,,,200,0.25,75,0,-1,25,26,32,0,22,26,0,3.6,3.6,600,1200,1.7,100,0.5,275,0.6,1800,800
 82,Meepo,Universal,Melee,Carry|Escape|Nuker|Disabler|Initiator|Pusher,,,,,,,200,0.25,75,0.25,3,25,20,26,23,17,18,2,2,1.9,150,900,1.7,100,0.38,305,0.9,1800,800
 9,Mirana,Agility,Ranged,Carry|Support|Escape|Nuker|Disabler,,,,,,,200,0.25,75,0.4,-2,25,22,28,20,26,22,2.2,3.1,1.9,630,900,1.7,100,0.35,285,0.6,1800,800
-114,Monkey King,Agility,Melee,Carry|Escape|Disabler|Initiator,1|2,,,,B,,200,1,75,0,1,25,29,33,19,23,20,2.8,3.7,1.8,300,900,1.6,95,0.45,300,0.6,1800,800
-10,Morphling,Agility,Ranged,Carry|Escape|Durable|Nuker|Disabler,1|2,,,,B,,200,0.5,75,0,-1,25,12,21,16,33,19,2.8,4.2,2,350,1300,1.5,100,0.5,285,0.7,1800,800
-138,Muerta,Intelligence,Ranged,Carry|Nuker|Disabler,1|2,,,,B,,200,0.25,75,0,0,25,28,31,19,21,23,2,2.7,3.6,575,3000,1.7,110,0.35,295,0.7,1800,800
+114,Monkey King,Agility,Melee,Carry|Escape|Disabler|Initiator,1|2,3,4,4,B,,200,1,75,0,1,25,29,33,19,23,20,2.8,3.7,1.8,300,900,1.6,95,0.45,300,0.6,1800,800
+10,Morphling,Agility,Ranged,Carry|Escape|Durable|Nuker|Disabler,1|2,3,1,4,B,,200,0.5,75,0,-1,25,12,21,16,33,19,2.8,4.2,2,350,1300,1.5,100,0.5,285,0.7,1800,800
+138,Muerta,Intelligence,Ranged,Carry|Nuker|Disabler,1|5,3,3,4,B,,200,0.25,75,0,0,25,28,31,19,21,23,2,2.7,3.6,575,3000,1.7,110,0.35,295,0.7,1800,800
 89,Naga Siren,Agility,Melee,Carry|Support|Pusher|Disabler|Initiator|Escape,,,,,,,200,1,75,0,1,25,23,25,21,22,19,2.4,3.4,2,150,900,1.7,100,0.5,330,0.6,1800,800
 53,Nature's Prophet,Universal,Ranged,Carry|Pusher|Escape|Nuker,,,,,,,200,0.25,75,0,0,25,20,26,19,14,22,2.6,2.6,3.5,600,1125,1.5,100,0.4,295,0.9,1800,800
 36,Necrophos,Intelligence,Ranged,Carry|Nuker|Durable|Disabler,,,,,,,200,0.25,75,0,2,25,26,30,18,12,23,2.3,1.3,2.7,500,1200,1.7,100,0.3,280,0.6,1800,800
@@ -75,19 +75,19 @@ id,name,primary_attribute,attack_type,roles,positions,laning,mid,late,meta_tier,
 57,Omniknight,Strength,Melee,Support|Durable|Nuker,,,,,,,200,0.25,75,0,2,25,31,41,22,15,18,3.1,1.5,2.1,150,900,1.7,100,0.433,310,0.6,1800,800
 111,Oracle,Intelligence,Ranged,Support|Nuker|Disabler|Escape,,,,,,,200,0.25,75,0.5,1,25,13,19,20,15,26,2.2,1.7,3.6,625,900,1.7,100,0.3,295,0.7,1800,800
 76,Outworld Destroyer,Intelligence,Ranged,Carry|Nuker|Disabler,,,,,,,200,1,75,0,0,25,23,32,21,17,30,2.7,1.6,4.2,450,900,1.9,100,0.46,315,0.6,1800,800
-120,Pangolier,Universal,Melee,Carry|Nuker|Disabler|Durable|Escape|Initiator,3|2,,,,B,,200,0.25,75,0,1,25,26,32,20,17,16,2.7,3.2,2.5,150,900,1.7,100,0.33,300,0.9,1800,800
+120,Pangolier,Universal,Melee,Carry|Nuker|Disabler|Durable|Escape|Initiator,3|2,3,5,4,B,,200,0.25,75,0,1,25,26,32,20,17,16,2.7,3.2,2.5,150,900,1.7,100,0.33,300,0.9,1800,800
 44,Phantom Assassin,Agility,Melee,Carry|Escape,,,,,,,200,1,75,0,1,25,35,37,19,22,15,2.2,3.4,1.7,150,900,1.7,110,0.3,310,0.8,1800,800
 12,Phantom Lancer,Agility,Melee,Carry|Escape|Pusher|Nuker,,,,,,,200,2,75,0,0,25,26,36,21,26,21,2.2,3.2,1.8,225,900,1.7,110,0.5,285,0.6,1800,800
 110,Phoenix,Strength,Ranged,Support|Nuker|Initiator|Escape|Disabler,,,,,,,200,2,75,0,-1,25,21,31,23,12,16,3.3,1.5,1.8,500,1100,1.7,100,0.35,280,0.9,1800,800
-137,Primal Beast,Strength,Melee,Initiator|Durable|Disabler,3|2,,,,B,,200,0.25,75,0,2,25,36,48,26,15,16,4.3,1,1.7,150,900,1.9,100,0.6,305,0.6,1800,800
-13,Puck,Intelligence,Ranged,Initiator|Disabler|Escape|Nuker,2|3,,,,B,,200,0.5,75,0.5,0,25,22,30,17,16,23,2.4,2.1,3.8,550,900,1.7,100,0.5,290,0.9,1800,800
+137,Primal Beast,Strength,Melee,Initiator|Durable|Disabler,3|2,4,4,2,B,,200,0.25,75,0,2,25,36,48,26,15,16,4.3,1,1.7,150,900,1.9,100,0.6,305,0.6,1800,800
+13,Puck,Intelligence,Ranged,Initiator|Disabler|Escape|Nuker,2|3,5,4,3,B,,200,0.5,75,0.5,0,25,22,30,17,16,23,2.4,2.1,3.8,550,900,1.7,100,0.5,290,0.9,1800,800
 14,Pudge,Strength,Melee,Disabler|Initiator|Durable|Nuker,,,,,,,200,2.5,75,0,0,25,45,51,25,13,16,3,1.4,1.8,175,0,1.7,100,0.5,280,0.7,1800,800
 45,Pugna,Intelligence,Ranged,Nuker|Pusher,,,,,,,200,0.25,75,0.75,0,25,21,28,19,16,29,2,1.5,4.5,600,900,1.7,100,0.5,325,0.6,1800,800
 39,Queen of Pain,Intelligence,Ranged,Carry|Nuker|Escape,,,,,,,200,0.25,75,0,0,25,26,32,20,20,25,2.4,2.5,3.7,550,1500,1.5,100,0.56,290,0.6,1800,800
 15,Razor,Agility,Ranged,Carry|Durable|Nuker|Pusher,,,,,,,200,1,75,0,0,25,20,32,22,24,21,2.8,2.8,2.2,475,2000,1.7,110,0.3,280,0.6,1800,800
 32,Riki,Agility,Melee,Carry|Escape|Disabler,,,,,,,200,3,75,0,0,25,22,26,18,26,14,2,2.4,1.3,150,900,1.7,90,0.3,315,0.6,1800,800
 131,Ringmaster,Intelligence,Ranged,Support|Nuker|Escape|Disabler,,,,,,,200,0.25,75,0,1,25,23,33,21,11,25,2.1,1.6,3,575,1200,1.7,100,0.5,310,0.6,1800,800
-86,Rubick,Intelligence,Ranged,Support|Disabler|Nuker,4|5,,,,B,,200,0.25,75,0.5,1,25,25,31,21,23,24,2,2.2,3.7,550,1125,1.7,100,0.4,290,0.7,1800,800
+86,Rubick,Intelligence,Ranged,Support|Disabler|Nuker,4|5,3,4,3,B,,200,0.25,75,0.5,1,25,25,31,21,23,24,2,2.2,3.7,550,1125,1.7,100,0.4,290,0.7,1800,800
 16,Sand King,Universal,Melee,Initiator|Disabler|Support|Nuker|Escape,,,,,,,200,0.25,75,0,1,25,19,29,23,19,17,2.5,2,2,150,900,1.7,100,0.53,290,0.6,1800,800
 79,Shadow Demon,Intelligence,Ranged,Support|Disabler|Initiator|Nuker,,,,,,,200,0.25,75,0,0,25,29,33,23,18,22,2.6,2.2,3.6,500,900,1.7,100,0.35,290,0.6,1800,800
 11,Shadow Fiend,Agility,Ranged,Carry|Nuker,,,,,,,200,0.25,75,0.3,0,25,16,22,19,25,16,2.7,3.6,2.2,525,1200,1.6,100,0.5,305,0.9,1800,800
@@ -96,7 +96,7 @@ id,name,primary_attribute,attack_type,roles,positions,laning,mid,late,meta_tier,
 101,Skywrath Mage,Intelligence,Ranged,Support|Nuker|Disabler,,,,,,,200,0.25,75,0.5,-2,25,16,26,22,13,25,2,0.8,4.1,625,1000,1.7,90,0.4,325,0.6,1800,800
 28,Slardar,Strength,Melee,Carry|Durable|Initiator|Disabler|Escape,,,,,,,200,0.25,75,0,2,25,30,38,21,17,15,3.4,2.1,1.5,150,0,1.7,100,0.36,300,0.6,1800,800
 93,Slark,Agility,Melee,Carry|Escape|Disabler|Nuker,,,,,,,200,0.25,75,0,0,25,35,41,20,21,16,2.1,1.5,1.9,150,0,1.7,120,0.5,300,0.7,1800,1800
-128,Snapfire,Universal,Ranged,Support|Nuker|Disabler|Escape,4|5,,,,B,,200,0.75,75,0,1,25,27,33,21,16,21,3.5,1.9,2.2,400,1800,1.8,100,0.35,300,0.6,1800,800
+128,Snapfire,Universal,Ranged,Support|Nuker|Disabler|Escape,4|5,4,5,3,B,,200,0.75,75,0,1,25,27,33,21,16,21,3.5,1.9,2.2,400,1800,1.8,100,0.35,300,0.6,1800,800
 35,Sniper,Agility,Ranged,Carry|Nuker,,,,,,,200,0.25,75,0,0,25,13,19,19,27,15,2,3.2,2.6,550,3000,1.7,100,0.17,285,0.7,1800,1400
 67,Spectre,Agility,Melee,Carry|Durable|Escape,,,,,,,200,1.5,75,0,0,25,23,27,22,29,16,2.3,2.3,1.7,150,900,1.8,110,0.3,295,0.6,1800,800
 71,Spirit Breaker,Strength,Melee,Carry|Initiator|Disabler|Durable|Escape,,,,,,,200,1.25,75,0.5,1,25,34,44,28,17,14,3.3,1.7,1.8,170,900,1.9,100,0.6,295,0.6,1800,800
@@ -104,14 +104,14 @@ id,name,primary_attribute,attack_type,roles,positions,laning,mid,late,meta_tier,
 18,Sven,Strength,Melee,Carry|Disabler|Initiator|Durable|Nuker,,,,,,,200,0.75,75,0,0,25,37,39,24,18,16,3.5,2.2,1.5,150,0,1.9,110,0.4,325,0.6,1800,800
 105,Techies,Universal,Ranged,Nuker|Disabler,,,,,,,200,1,75,0.5,2,25,20,22,19,16,25,2.6,1.8,2.7,600,900,1.7,90,0.5,310,0.6,1800,800
 46,Templar Assassin,Agility,Ranged,Carry|Escape,,,,,,,200,0,75,0,0,25,28,33,21,23,20,2.4,3.4,2.2,250,1000,1.6,100,0.3,315,0.7,1800,800
-109,Terrorblade,Agility,Melee,Carry|Pusher|Nuker,1|2,,,,B,,200,0.5,75,0,6,25,26,32,18,23,19,2,4,1.6,150,900,1.5,110,0.3,315,0.8,1800,800
+109,Terrorblade,Agility,Melee,Carry|Pusher|Nuker,1|2,2,3,5,B,,200,0.5,75,0,6,25,26,32,18,23,19,2,4,1.6,150,900,1.5,110,0.3,315,0.8,1800,800
 29,Tidehunter,Strength,Melee,Initiator|Durable|Disabler|Nuker|Carry,,,,,,,200,0.25,75,0,0,25,25,31,25,15,20,3.7,1.5,1.7,150,900,1.7,100,0.6,300,0.6,1800,800
 98,Timbersaw,Strength,Melee,Nuker|Durable|Escape,,,,,,,200,0.25,75,0.5,0,25,25,29,23,13,24,3.6,1.8,2.7,150,900,1.7,90,0.36,280,0.6,1800,800
 34,Tinker,Intelligence,Ranged,Carry|Nuker|Pusher,,,,,,,200,0.5,75,0.5,2,25,22,28,20,17,30,2.3,1.4,3.3,500,900,1.7,100,0.35,305,0.6,1800,800
 19,Tiny,Strength,Melee,Carry|Nuker|Pusher|Initiator|Durable|Disabler,,,,,,,200,1,75,0,0,25,31,37,30,0,19,4.2,0,2.4,150,900,1.7,85,0.4,275,0.6,1800,800
 83,Treant Protector,Strength,Melee,Support|Initiator|Durable|Disabler|Escape,,,,,,,200,0.25,75,0.25,1,25,60,68,25,15,17,3.4,1.8,1.8,150,900,1.9,90,0.6,280,0.6,1800,800
 95,Troll Warlord,Agility,Ranged,Carry|Pusher|Disabler|Durable,,,,,,,200,1.25,75,0,-1,25,27,35,21,24,13,2.5,3.3,1,500,1200,1.7,100,0.3,290,0.6,1800,800
-100,Tusk,Strength,Melee,Initiator|Disabler|Nuker,4|5,,,,B,,200,1,75,0.5,1,25,29,33,23,23,18,3.9,1.9,1.8,150,900,1.7,100,0.36,310,0.7,1800,800
+100,Tusk,Strength,Melee,Initiator|Disabler|Nuker,4|5,5,3,2,B,,200,1,75,0.5,1,25,29,33,23,23,18,3.9,1.9,1.8,150,900,1.7,100,0.36,310,0.7,1800,800
 108,Underlord,Strength,Melee,Support|Nuker|Disabler|Durable|Escape,,,,,,,200,0.25,75,0,3,25,37,43,25,12,18,3.2,1.6,2.3,200,900,1.7,100,0.45,290,0.6,1800,800
 85,Undying,Strength,Melee,Support|Durable|Disabler|Nuker,,,,,,,200,-0.5,75,0.5,0,25,33,41,22,13,27,2.4,1.2,2.8,150,900,1.7,100,0.3,295,0.6,1800,800
 70,Ursa,Agility,Melee,Carry|Durable|Disabler,,,,,,,200,1,75,0,1,25,24,28,25,18,16,2.4,2.8,1.5,150,900,1.7,100,0.3,310,0.6,1800,800
@@ -119,7 +119,7 @@ id,name,primary_attribute,attack_type,roles,positions,laning,mid,late,meta_tier,
 40,Venomancer,Universal,Ranged,Support|Nuker|Initiator|Pusher|Disabler,,,,,,,200,0.25,75,0,0,25,18,21,19,25,19,2.1,2.8,1.9,450,900,1.7,115,0.3,280,0.6,1800,800
 47,Viper,Agility,Ranged,Carry|Durable|Initiator|Disabler,,,,,,,200,0.25,75,0,-2,25,27,29,21,21,17,2.4,2.9,2,575,1200,1.7,110,0.33,275,0.6,1800,800
 92,Visage,Universal,Ranged,Support|Nuker|Durable|Disabler|Pusher,,,,,,,200,0.25,75,0,0,25,21,31,22,12,22,2.8,1.3,2.6,600,1400,1.7,110,0.4,285,0.6,1800,800
-126,Void Spirit,Universal,Melee,Carry|Escape|Nuker|Disabler,2|4,,,,B,,200,0.25,75,0,-1,25,18,22,22,22,24,2.6,2.2,3.1,200,900,1.7,100,0.35,290,0.7,1800,800
+126,Void Spirit,Universal,Melee,Carry|Escape|Nuker|Disabler,2|4,3,5,3,B,,200,0.25,75,0,-1,25,18,22,22,22,24,2.6,2.2,3.1,200,900,1.7,100,0.35,290,0.7,1800,800
 37,Warlock,Intelligence,Ranged,Support|Initiator|Disabler,,,,,,,200,0.25,75,0,1,25,27,37,22,10,25,2.4,1,3.1,600,1200,1.7,95,0.3,300,0.6,1800,800
 63,Weaver,Agility,Ranged,Carry|Escape,,,,,,,200,1.25,75,0.5,1,25,37,43,16,17,20,2.1,3.3,2,425,900,1.8,120,0.55,275,0.6,1800,800
 21,Windranger,Universal,Ranged,Carry|Support|Disabler|Escape|Nuker,,,,,,,200,0.75,75,0.25,0,25,24,36,18,20,18,2.6,2.1,3.2,600,1250,1.5,90,0.4,285,0.8,1800,800

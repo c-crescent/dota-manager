@@ -365,9 +365,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 5,
+        "mid": 4,
+        "late": 2
       }
     },
     {
@@ -737,9 +737,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 2,
+        "mid": 4,
+        "late": 4
       }
     },
     {
@@ -1058,9 +1058,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 4,
+        "mid": 4,
+        "late": 3
       }
     },
     {
@@ -1105,9 +1105,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 3,
+        "mid": 5,
+        "late": 4
       }
     },
     {
@@ -1709,9 +1709,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 2,
+        "mid": 4,
+        "late": 5
       }
     },
     {
@@ -1758,9 +1758,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 5,
+        "mid": 4,
+        "late": 3
       }
     },
     {
@@ -1852,9 +1852,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 4,
+        "mid": 4,
+        "late": 3
       }
     },
     {
@@ -2771,9 +2771,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 4,
+        "mid": 2,
+        "late": 4
       }
     },
     {
@@ -2820,9 +2820,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 3,
+        "mid": 5,
+        "late": 3
       }
     },
     {
@@ -3009,9 +3009,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 3,
+        "mid": 4,
+        "late": 4
       }
     },
     {
@@ -3059,9 +3059,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 3,
+        "mid": 1,
+        "late": 4
       }
     },
     {
@@ -3102,14 +3102,14 @@
       },
       "positions": [
         1,
-        2
+        5
       ],
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 3,
+        "mid": 3,
+        "late": 4
       }
     },
     {
@@ -3574,9 +3574,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 3,
+        "mid": 5,
+        "late": 4
       }
     },
     {
@@ -3759,9 +3759,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 4,
+        "mid": 4,
+        "late": 2
       }
     },
     {
@@ -3808,9 +3808,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 5,
+        "mid": 4,
+        "late": 3
       }
     },
     {
@@ -4128,9 +4128,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 3,
+        "mid": 4,
+        "late": 3
       }
     },
     {
@@ -4546,9 +4546,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 4,
+        "mid": 5,
+        "late": 3
       }
     },
     {
@@ -4912,9 +4912,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 2,
+        "mid": 3,
+        "late": 5
       }
     },
     {
@@ -5238,9 +5238,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 5,
+        "mid": 3,
+        "late": 2
       }
     },
     {
@@ -5612,9 +5612,9 @@
       "meta_tier": "B",
       "counters": [],
       "phase_ratings": {
-        "laning": null,
-        "mid": null,
-        "late": null
+        "laning": 3,
+        "mid": 5,
+        "late": 3
       }
     },
     {

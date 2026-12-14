@@ -13,7 +13,7 @@ Real Dota 2 hero data, compiled for building and tuning the game's hero system. 
   - `positions`: the main position, then one flex position. In the CSV they're joined by `|`, for example `3|2`.
   - `meta_tier`: B for every hero to start. Patches will move tiers in 0.3.
   - `counters`: empty for now; to be filled in later.
-  - `laning`, `mid`, `late`: phase ratings, 1-5 each, for how strong the hero is at that stage. They replace a single power curve, because many heroes are strong at more than one stage. Empty until set.
+  - `laning`, `mid`, `late`: phase ratings, 1-5 each, for how strong the hero is at that stage. They replace a single power curve, because many heroes are strong at more than one stage. Set for the 20 heroes above.
 
 ## Source
 
