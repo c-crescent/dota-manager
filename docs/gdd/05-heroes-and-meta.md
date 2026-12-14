@@ -6,11 +6,11 @@ The game has about 90 fictional heroes. Balance patches every 6-8 weeks reshuffl
 
 - **Roles:** the positions (1-5) the hero can play.
 - **Archetype tags:** Carry, Nuker, Initiator, Disabler, Pusher, Escape, Support.
-- **Power curve:** Early, Mid or Late game.
+- **Phase ratings:** Laning, Mid and Late, each 1-5. A hero can be strong at more than one stage of a game.
 - **Meta tier:** S to D, changed by patches.
 - **Counters:** a short list of heroes it is strong or weak against.
 
-To keep 90 heroes balanced, each hero's stats come from its tags and power curve, plus a few hand-set adjustments.
+To keep 90 heroes balanced, each hero's stats come from its tags and phase ratings, plus a few hand-set adjustments.
 
 ## Patches
 
