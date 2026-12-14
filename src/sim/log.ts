@@ -62,7 +62,8 @@ const LATE: Moment[] = [
   (r, w) => `${w.tag} break the ${r.pick(LANES)} high ground and take the barracks.`,
   (_, w) => `${fmt(w.k)} picks off ${fmt(w.v)} before the fight starts.`,
 ];
-const THROW: Moment = (_, w) => `${w.other} overextend and get caught. ${w.tag} wipe them and turn the game!`;
+const THROW: Moment = (_, w) =>
+  `${w.other} overextend and get caught. ${w.tag} wipe them and claw back into the game!`;
 
 /** Builds 6-12 key moments and phase summaries for one game. */
 export function buildLog(rng: Rng, ctx: LogContext, phases: LogPhase[], winnerSide: 'A' | 'B'): LogLine[] {
